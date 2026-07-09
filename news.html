@@ -340,7 +340,7 @@
             let html = '';
             filtered.forEach(post => {
                 const snippet = db.markdownToText(post.content).slice(0, 100);
-                const imgUrl = 'profiletest.png';
+                const imgUrl = post.image || 'profiletest.png';
                 html += `
                     <article onclick="location.href='news-detail.html?id=${post.id}'" class="flex flex-col md:flex-row gap-base p-base bg-white rounded-xl shadow-[0px_2px_8px_rgba(0,0,0,0.08)] hover:scale-[0.99] transition-transform cursor-pointer">
                         <div class="w-full md:w-48 h-32 rounded-lg overflow-hidden shrink-0">

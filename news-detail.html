@@ -137,8 +137,10 @@
 <p id="post-date" class="font-label-tabular text-outline mt-xs">YYYY.MM.DD</p>
 </div>
 </section>
-<section id="post-body" class="bg-white p-lg rounded-2xl shadow-sm border border-outline-variant/30 font-body-lg text-on-surface leading-relaxed min-h-[300px]">
-</section>
+<div id="post-image-container" class="hidden mb-lg rounded-2xl overflow-hidden shadow-sm border border-outline-variant/30 max-h-[450px]">
+<img id="post-image" class="w-full h-full object-cover" src="" alt="대표 이미지" />
+</div>
+<section id="post-body" class="bg-white p-lg rounded-2xl shadow-sm border border-outline-variant/30 font-body-lg text-on-surface leading-relaxed min-h-[300px]"></section>
 </main>
 <footer class="w-full bg-surface-container-highest mt-xxl py-xl mb-16 md:mb-0">
 <div class="max-w-[1200px] mx-auto px-page-margin">
@@ -222,6 +224,15 @@
             document.getElementById('post-title').textContent = post.title;
             document.getElementById('post-date').textContent = post.date;
             document.getElementById('post-body').innerHTML = db.renderMarkdown(post.content);
+
+            const imageContainer = document.getElementById('post-image-container');
+            const postImage = document.getElementById('post-image');
+            if (post.image) {
+                postImage.src = post.image;
+                imageContainer.classList.remove('hidden');
+            } else {
+                imageContainer.classList.add('hidden');
+            }
 
             if (db.isAdmin()) {
                 const actions = document.getElementById('admin-actions');

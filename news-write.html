@@ -141,6 +141,17 @@
 <input id="title-input" class="w-full h-12 px-4 rounded-lg border border-outline bg-white focus:border-primary focus:ring-1 focus:ring-primary font-body-md" placeholder="제목을 입력하세요 (최대 100자)" type="text" maxlength="100" required/>
 </div>
 <div>
+<label class="block font-subtitle text-body-md text-on-surface mb-sm" for="image-input">대표 이미지 첨부</label>
+<input id="image-input" class="w-full font-body-md text-on-surface border border-outline rounded-lg p-2 bg-white focus:border-primary focus:ring-1 focus:ring-primary" type="file" accept="image/*"/>
+<div id="image-preview-container" class="mt-sm hidden">
+<p class="text-body-sm text-on-surface-variant mb-xs">이미지 미리보기:</p>
+<div class="relative w-48 h-32 rounded-lg overflow-hidden border border-outline-variant/30">
+<img id="image-preview" class="w-full h-full object-cover" src="" alt="미리보기" />
+<button type="button" id="remove-image-btn" class="absolute top-1 right-1 bg-error text-on-error w-8 h-8 rounded-full flex items-center justify-center shadow-md hover:opacity-90 active:scale-95 transition-transform"><span class="material-symbols-outlined text-[18px]">close</span></button>
+</div>
+</div>
+</div>
+<div>
 <label class="block font-subtitle text-body-md text-on-surface mb-sm" for="content-textarea">본문 내용 (마크다운 지원)</label>
 <textarea id="content-textarea" rows="12" class="w-full p-4 rounded-lg border border-outline bg-white focus:border-primary focus:ring-1 focus:ring-primary font-body-md placeholder:text-outline-variant" placeholder="여기에 마크다운 문법으로 작성하세요. 예) **굵게**, # 제목, - 리스트 등" required></textarea>
 </div>
@@ -221,8 +232,15 @@
         const titleInput = document.getElementById('title-input');
         const categorySelect = document.getElementById('category-select');
         const contentTextarea = document.getElementById('content-textarea');
+        const imageInput = document.getElementById('image-input');
+        const imagePreviewContainer = document.getElementById('image-preview-container');
+        const imagePreview = document.getElementById('image-preview');
+        const removeImageBtn = document.getElementById('remove-image-btn');
         const pageTitle = document.getElementById('page-title');
         const id = new URLSearchParams(window.location.search).get('id');
+
+        let currentImage = null;
+        let imageDeleted = false;
 
         document.addEventListener('DOMContentLoaded', async () => {
             if (id) {
@@ -232,11 +250,37 @@
                     titleInput.value = post.title;
                     categorySelect.value = post.category;
                     contentTextarea.value = post.content;
+                    if (post.image) {
+                        currentImage = post.image;
+                        imagePreview.src = post.image;
+                        imagePreviewContainer.classList.remove('hidden');
+                    }
                 } else {
                     alert("게시글이 존재하지 않습니다.");
                     window.location.href = 'news.html';
                 }
             }
+
+            imageInput.addEventListener('change', (e) => {
+                const file = e.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = (event) => {
+                        imagePreview.src = event.target.result;
+                        imagePreviewContainer.classList.remove('hidden');
+                        imageDeleted = false;
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+
+            removeImageBtn.addEventListener('click', () => {
+                imageInput.value = '';
+                imagePreview.src = '';
+                imagePreviewContainer.classList.add('hidden');
+                imageDeleted = true;
+                currentImage = null;
+            });
 
             document.getElementById('cancel-btn').addEventListener('click', () => {
                 if (id) {
@@ -252,6 +296,7 @@
                 const title = titleInput.value.trim();
                 const category = categorySelect.value;
                 const content = contentTextarea.value.trim();
+                const file = imageInput.files[0];
 
                 if (!title || !content) {
                     alert("제목과 내용을 입력해 주세요.");
@@ -260,9 +305,14 @@
 
                 const postData = { title, category, content };
                 if (id) postData.id = id;
+                if (imageDeleted) {
+                    postData.image = null;
+                } else if (currentImage) {
+                    postData.image = currentImage;
+                }
 
                 try {
-                    const saved = await db.savePost(postData);
+                    const saved = await db.savePost(postData, file);
                     alert("성공적으로 저장되었습니다.");
                     window.location.href = `news-detail.html?id=${saved.id}`;
                 } catch (err) {

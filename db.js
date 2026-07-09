@@ -82,12 +82,96 @@ async function getPost(id) {
   return posts.find(p => p.id === id) || null;
 }
 
-async function savePost(post) {
+async function compressImage(file) {
+  return new Promise((resolve) => {
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement('canvas');
+        const MAX_WIDTH = 1000;
+        let width = img.width;
+        let height = img.height;
+
+        if (width > MAX_WIDTH) {
+          height = Math.round((height * MAX_WIDTH) / width);
+          width = MAX_WIDTH;
+        }
+
+        canvas.width = width;
+        canvas.height = height;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, width, height);
+        resolve(canvas.toDataURL('image/jpeg', 0.75));
+      };
+      img.src = e.target.result;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+async function uploadImage(file) {
+  if (!file) return null;
+  const cfg = await loadConfig();
+  const token = String(cfg.github_token || '').trim().replace(/\s+/g, "");
+  const owner = cfg.github_owner;
+  const repo = cfg.github_repo;
+
+  const compressedDataUrl = await compressImage(file);
+
+  if (token && owner && repo) {
+    const base64Data = compressedDataUrl.split(',')[1];
+    const timestamp = Date.now();
+    const cleanFileName = file.name.replace(/[^a-zA-Z0-9.-]/g, '_');
+    const imagePath = `data/images/${timestamp}_${cleanFileName}`;
+    const url = `https://api.github.com/repos/${owner}/${repo}/contents/${imagePath}`;
+
+    const headers = {
+      'Authorization': `token ${token}`,
+      'Accept': 'application/vnd.github.v3+json',
+      'Content-Type': 'application/json'
+    };
+
+    const body = {
+      message: `feat: upload image ${cleanFileName}`,
+      content: base64Data
+    };
+
+    const res = await fetch(url, {
+      method: 'PUT',
+      headers,
+      body: JSON.stringify(body)
+    });
+
+    if (res.ok) {
+      return imagePath;
+    } else {
+      const err = await res.json();
+      console.error("Image upload failed, fallback to base64 Data URL", err);
+      return compressedDataUrl;
+    }
+  }
+
+  return compressedDataUrl;
+}
+
+async function savePost(post, imageFile) {
   const cfg = await loadConfig();
   const token = String(cfg.github_token || '').trim().replace(/\s+/g, "");
   const owner = cfg.github_owner;
   const repo = cfg.github_repo;
   const path = cfg.data_file_path;
+
+  if (imageFile) {
+    try {
+      const imgUrl = await uploadImage(imageFile);
+      if (imgUrl) {
+        post.image = imgUrl;
+      }
+    } catch (e) {
+      console.error("Image upload failed during save", e);
+    }
+  }
 
   let posts = await getPosts();
   if (post.id) {
@@ -280,5 +364,6 @@ window.db = {
   isAdmin,
   requireAdmin,
   renderMarkdown,
-  markdownToText
+  markdownToText,
+  uploadImage
 };
