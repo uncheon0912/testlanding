@@ -1,0 +1,524 @@
+<!DOCTYPE html><html lang="ko"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>성남 공인중개사 - 성남 부동산의 모든 것</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Hanken Grotesk', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(120, 121, 97, 0.2);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 16px;
+        }
+    </style>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "on-secondary-fixed-variant": "#454a00",
+                "tertiary-fixed": "#b8ebf4",
+                "surface-dim": "#dcdbc8",
+                "on-surface": "#1c1c11",
+                "surface-container-highest": "#e5e3d0",
+                "on-secondary": "#ffffff",
+                "tertiary": "#33666d",
+                "outline-variant": "#c8c8ad",
+                "on-tertiary-container": "#40727a",
+                "on-primary-container": "#697000",
+                "inverse-primary": "#c4d000",
+                "error-container": "#ffdad6",
+                "primary-fixed-dim": "#c4d000",
+                "surface-variant": "#e5e3d0",
+                "on-error-container": "#93000a",
+                "secondary-container": "#e2e98c",
+                "surface": "#fcfae6",
+                "outline": "#787961",
+                "on-primary-fixed-variant": "#464a00",
+                "error": "#ba1a1a",
+                "background": "#fcfae6",
+                "surface-bright": "#fcfae6",
+                "on-tertiary": "#ffffff",
+                "on-primary": "#ffffff",
+                "primary-container": "#eaf732",
+                "on-background": "#1c1c11",
+                "on-primary-fixed": "#1b1d00",
+                "primary-fixed": "#e0ed25",
+                "on-tertiary-fixed-variant": "#174e55",
+                "inverse-on-surface": "#f3f2de",
+                "secondary": "#5d6314",
+                "on-surface-variant": "#474833",
+                "secondary-fixed-dim": "#c6cd73",
+                "tertiary-container": "#c2f6ff",
+                "primary": "#5d6300",
+                "secondary-fixed": "#e2e98c",
+                "on-error": "#ffffff",
+                "on-tertiary-fixed": "#001f24",
+                "on-secondary-container": "#63691a",
+                "tertiary-fixed-dim": "#9ccfd8",
+                "on-secondary-fixed": "#1b1d00",
+                "surface-container-low": "#f6f4e1",
+                "surface-container-high": "#eae9d6",
+                "surface-container": "#f0efdb",
+                "surface-tint": "#5d6300",
+                "surface-container-lowest": "#ffffff",
+                "inverse-surface": "#313124"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "page-margin": "20px",
+                "xxl": "48px",
+                "xs": "4px",
+                "xl": "32px",
+                "gutter": "12px",
+                "max-width": "480px",
+                "sm": "8px",
+                "base": "16px",
+                "md": "12px",
+                "lg": "24px"
+        },
+        "fontFamily": {
+                "subtitle": [
+                        "Hanken Grotesk"
+                ],
+                "body-sm": [
+                        "Hanken Grotesk"
+                ],
+                "display-lg": [
+                        "Hanken Grotesk"
+                ],
+                "display-hero": [
+                        "Hanken Grotesk"
+                ],
+                "heading-md": [
+                        "Hanken Grotesk"
+                ],
+                "body-lg": [
+                        "Hanken Grotesk"
+                ],
+                "body-md": [
+                        "Hanken Grotesk"
+                ],
+                "label-tabular": [
+                        "JetBrains Mono"
+                ],
+                "display-lg-mobile": [
+                        "Hanken Grotesk"
+                ],
+                "heading-lg": [
+                        "Hanken Grotesk"
+                ]
+        },
+        "fontSize": {
+                "subtitle": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-sm": [
+                        "13px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "display-lg": [
+                        "26px",
+                        {
+                                "lineHeight": "36px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "display-hero": [
+                        "30px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "heading-md": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "14px",
+                        {
+                                "lineHeight": "22px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-tabular": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "display-lg-mobile": [
+                        "22px",
+                        {
+                                "lineHeight": "30px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "heading-lg": [
+                        "22px",
+                        {
+                                "lineHeight": "30px",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+</head>
+<body class="bg-surface-container-low text-on-surface selection:bg-primary-container">
+<header class="bg-surface-container-lowest border-b border-outline-variant docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center px-page-margin h-14 max-w-[1200px] mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+<a href="index.html"><h1 class="font-display-lg text-display-lg text-primary tracking-tight">미담공장 공인중개사</h1></a>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary font-bold font-subtitle text-subtitle" href="index.html">홈</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-subtitle text-subtitle" href="#">매물찾기</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-subtitle text-subtitle" href="news.html">소식</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-subtitle text-subtitle" href="#">고객센터</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant">search</span>
+<button class="hidden md:block bg-primary text-on-primary px-4 py-2 rounded-lg font-subtitle text-body-sm hover:opacity-90 transition-opacity">상담 예약</button>
+</div>
+</div>
+</header>
+<main class="max-w-[1200px] mx-auto px-page-margin pb-xxl">
+<section class="relative py-xxl overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center brightness-[0.9] opacity-10" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBt0WngmxZS_U2AA5gVdjncLNkELcmMkW5N7IoUiI4XdJf0jpmbe1JgakMmdGLTEqL6z54fL_0blrDmH0vLLychL5IjJO6t9F1w6EoRgMl_CncPKoxZuuWEntUzBnkfPFr-OVPu_vWYjgDqrTU593rOYCYgaD0PCGiUPj_TuQolLaaj7YSGrQ1e5z9NHS6juH4BuJU1NWjk4IBASHHePGN8LeuXTflOe0lQ1AYVS9qKH5wHgEfaBw&quot;);"></div>
+</div>
+<div class="relative z-10 text-center flex flex-col items-center">
+<span class="inline-block bg-primary-container text-on-primary-container px-4 py-1.5 rounded-full font-subtitle text-body-sm mb-6">성남시 No.1 부동산 전문가</span>
+<h2 class="font-display-hero text-[42px] leading-tight mb-8 text-on-background">
+                    성남의 모든 부동산,<br>
+<span class="text-primary">가장 빠르고 정확하게</span>
+</h2>
+<div class="flex flex-col md:flex-row gap-4 w-full max-w-md">
+<button class="flex-1 h-14 rounded-2xl bg-blue-600 text-white font-subtitle text-subtitle flex items-center justify-center gap-2 hover:scale-[0.98] transition-transform shadow-lg shadow-blue-600/20">
+<span class="material-symbols-outlined">call</span>
+                        전화 상담 시작하기
+                    </button>
+<button class="flex-1 h-14 rounded-2xl bg-surface-container-lowest text-primary border border-primary/20 font-subtitle text-subtitle hover:bg-primary-container transition-colors">
+                        카카오톡 문의
+                    </button>
+</div>
+</div>
+</section>
+<section class="mb-xxl">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest p-xl rounded-[24px] shadow-sm border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-primary-container/30 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[28px]" style="font-variation-settings: &quot;FILL&quot; 1;">verified</span>
+</div>
+<h3 class="font-heading-md text-heading-md mb-3">신뢰의 가치</h3>
+<p class="font-body-md text-on-surface-variant">10년 이상의 무사고 경력으로 고객님의 소중한 자산을 가장 안전하게 지켜드립니다.</p>
+</div>
+<div class="bg-surface-container-lowest p-xl rounded-[24px] shadow-sm border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-secondary-container/30 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary text-[28px]" style="font-variation-settings: &quot;FILL&quot; 1;">location_on</span>
+</div>
+<h3 class="font-heading-md text-heading-md mb-3">성남 지역 전문성</h3>
+<p class="font-body-md text-on-surface-variant">분당, 수정, 중원구 각 동네별 심층 데이터를 바탕으로 최적의 매물을 매칭합니다.</p>
+</div>
+<div class="bg-surface-container-lowest p-xl rounded-[24px] shadow-sm border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-primary-container/20 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[28px]" style="font-variation-settings: &quot;FILL&quot; 1;">bolt</span>
+</div>
+<h3 class="font-heading-md text-heading-md mb-3">빠른 거래 강점</h3>
+<p class="font-body-md text-on-surface-variant">독자적인 네트워크와 디지털 마케팅을 통해 평균 거래 체결 속도를 30% 단축했습니다.</p>
+</div>
+</div>
+</section>
+<section class="mb-xxl">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h2 class="font-heading-lg text-heading-lg mb-1">이 주의 추천 매물</h2>
+<p class="font-body-md text-on-surface-variant">전문가가 엄선한 성남의 프리미엄 매물을 확인하세요.</p>
+</div>
+<button class="text-primary font-subtitle text-body-md flex items-center gap-1 hover:underline">
+                    전체 보기 <span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all group cursor-pointer" style="transform: translateY(0px);">
+<div class="relative h-48">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCoBkO5BgIFwSu0XQMaswt87IRTEkg1cSOk_qx-j14c-3aPWircvsB1jV-ecA_N1nuC80viGLvgOQstWVkcJ2Nz-9vAb56UQV6C6nvEPTeU6LVwZ7sGkpOKhU_obnmdoSDR0x9izG9IpLPeOmjCAIVxXTj8Y-lDoCd98vt4P3XaFnbnCG0OEzoe4qK_hBTzpgnHkdb6FIgmnStdh7sKvgkS8HmSGYEwcCav8C0Gn97880pOCp4vgg&quot;);"></div>
+<span class="absolute top-3 left-3 bg-primary text-on-primary text-[11px] font-bold px-2 py-1 rounded">추천</span>
+</div>
+<div class="p-base">
+<p class="text-primary font-subtitle text-body-sm mb-1">아파트 · 분당구 수내동</p>
+<h4 class="font-subtitle text-subtitle mb-4 line-clamp-1">양지마을 1단지 금호아파트</h4>
+<div class="flex justify-between items-center border-t border-outline-variant/30 pt-4">
+<span class="font-label-tabular text-label-tabular text-on-surface">매매 18억 5,000</span>
+<span class="text-on-surface-variant text-body-sm">84m² · 고층</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all group cursor-pointer" style="transform: translateY(0px);">
+<div class="relative h-48">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAzeXEoxhgL6G0tLXGbO54cZop8VaJSb-aHEZqgcnxkA1XYgQSGRevFWj6RnwKRbWQ2KFEBtDippxcpi-ziOghMBZNT0S_G6oSkTY77mvvT1YLQhJmeTv57TNDlls9R2BoLJLLbuLlw3A1WyLZmTNXt5CvvftnIVnFocBoGKDHFjoug1yBcf0cyAh8zKJxciLgiuAJdm1ih3daM_rydJrSx0mXz90S89aLuYaSMVNaxI4JNamBIfg&quot;);"></div>
+<span class="absolute top-3 left-3 bg-secondary text-on-secondary text-[11px] font-bold px-2 py-1 rounded">신규</span>
+</div>
+<div class="p-base">
+<p class="text-primary font-subtitle text-body-sm mb-1">상가 · 분당구 삼평동</p>
+<h4 class="font-subtitle text-subtitle mb-4 line-clamp-1">판교 테크노밸리 코너 상가</h4>
+<div class="flex justify-between items-center border-t border-outline-variant/30 pt-4">
+<span class="font-label-tabular text-label-tabular text-on-surface">월세 500/420</span>
+<span class="text-on-surface-variant text-body-sm">45m² · 1층</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all group cursor-pointer" style="transform: translateY(0px);">
+<div class="relative h-48">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBMuqRgj_Syk6S3O_pQP_Z0Em2Rtt877SyLbw0IAoAuNnC86wvU3zaSURXoBFS1Vnj4oDaMYqOrJZ_n1s-7Dv_16IPgRNQ26RCADpJ6PAKTSCcURgI_x03Jj98zFStmDfY9PHKYcfFyIjdVugZjbOvqpWhnSk92SG_oi4MB5L7jbTJWHsClS70Hmf5gn4NgvXJ3354G9blDJkTsMwq24y1f2a3IdE-oJUVtPEl_8Dykvud1TGmzZA&quot;);"></div>
+</div>
+<div class="p-base">
+<p class="text-primary font-subtitle text-body-sm mb-1">오피스텔 · 수정구 창곡동</p>
+<h4 class="font-subtitle text-subtitle mb-4 line-clamp-1">위례 지웰 푸르지오</h4>
+<div class="flex justify-between items-center border-t border-outline-variant/30 pt-4">
+<span class="font-label-tabular text-label-tabular text-on-surface">전세 5억 2,000</span>
+<span class="text-on-surface-variant text-body-sm">59m² · 중층</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all group cursor-pointer" style="transform: translateY(0px);">
+<div class="relative h-48">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuA5vcJYU_x_QNAxk5XWh_HWfd-TyHrY04QobcYNk-C71J865fjlPSvrBNss9rmA3kUjNadJSoRzclU3bGRHnkYlrQQ6i4bOwifnNAAn8qBY0zxVIHd1tx-Rkc3L7isKkFwpGxypzaoYO3pv4TA1o4GFGwlauAyQ-QwWBIiRh3nM_1UgeAoM6I_Xl1To5XUw3vUFUGabrIsdWCAy7x8_ov2tyx9n5E-ThAF9XSeXLY1Op_lSPS09sA&quot;);"></div>
+</div>
+<div class="p-base">
+<p class="text-primary font-subtitle text-body-sm mb-1">빌라/주택 · 중원구 성남동</p>
+<h4 class="font-subtitle text-subtitle mb-4 line-clamp-1">모란역 인근 신축급 빌라</h4>
+<div class="flex justify-between items-center border-t border-outline-variant/30 pt-4">
+<span class="font-label-tabular text-label-tabular text-on-surface">매매 4억 1,000</span>
+<span class="text-on-surface-variant text-body-sm">48m² · 3층</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mb-xxl bg-surface-container-low rounded-[32px] p-xl md:p-xxl">
+<div class="max-w-[1000px] mx-auto flex flex-col md:flex-row items-center gap-10">
+<div class="w-48 h-48 md:w-64 md:h-64 rounded-[24px] overflow-hidden border-4 border-white shadow-xl flex-shrink-0 bg-surface-dim">
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('profiletest.png');"></div>
+</div>
+<div class="flex-1">
+<span class="text-primary font-bold font-subtitle text-body-sm mb-2 block">대표 공인중개사</span>
+<h2 class="font-heading-lg text-[28px] leading-tight mb-6 text-on-surface">성남 지역 10년, 믿음직한 파트너<br>박인별 대표입니다</h2>
+<p class="font-body-lg text-on-surface-variant mb-8 leading-relaxed">
+            안녕하세요. 성남 전 지역에서 10년 이상 신뢰를 쌓아온 박인별입니다. 단순한 매물 중개를 넘어, 고객님의 소중한 자산 가치를 극대화할 수 있는 전략적 파트너가 되어드리겠습니다. 
+        </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-2 block">apartment</span>
+<p class="font-subtitle text-body-sm">아파트 전문</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-2 block">storefront</span>
+<p class="font-subtitle text-body-sm">상가/빌딩</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/20">
+<span class="material-symbols-outlined text-primary mb-2 block">home_work</span>
+<p class="font-subtitle text-body-sm">재개발/재건축</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mb-xxl">
+<div class="text-center mb-10">
+<h2 class="font-heading-lg text-heading-lg mb-2">고객이 증명하는 성남 부동산의 가치</h2>
+<p class="font-body-md text-on-surface-variant">미담공장과 함께하신 실제 고객님들의 생생한 후기입니다.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest p-base rounded-2xl shadow-sm border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 min-h-[66px]">"급하게 전세를 구해야 했는데, 박 대표님이 조건에 딱 맞는 매물을 바로 연결해주셨어요. 계약 과정도 투명해서 안심했습니다."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-secondary font-bold">김</div>
+<span class="font-subtitle text-body-sm">김*호 고객님</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-base rounded-2xl shadow-sm border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 min-h-[66px]">"판교 상가 매칭 속도가 정말 빠르네요. 전문적인 분석 데이터를 토대로 상담해주셔서 큰 도움이 되었습니다."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center text-tertiary font-bold">이</div>
+<span class="font-subtitle text-body-sm">이*서 고객님</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-base rounded-2xl shadow-sm border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="flex items-center gap-1 mb-4">
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined text-primary-fixed-dim text-sm" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 min-h-[66px]">"성남 재개발 시장은 박인별 대표님께 맡겨야 합니다. 해박한 지식과 현장 정보력이 정말 최고예요."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-primary font-bold">박</div>
+<span class="font-subtitle text-body-sm">박*준 고객님</span>
+</div>
+</div>
+</div>
+</section>
+<section id="news-section" class="mb-xxl">
+<div class="flex flex-col md:flex-row gap-10">
+<div class="flex-1">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-heading-lg text-heading-lg">성남 부동산 소식</h2>
+<a href="news.html"><span class="material-symbols-outlined text-on-surface-variant cursor-pointer">add</span></a>
+</div>
+<div id="board-preview" class="space-y-1">
+</div>
+<div class="pt-6 text-right">
+<a href="news.html" class="text-primary font-subtitle text-body-md hover:underline inline-flex items-center gap-1">전체 게시글 보기 →</a>
+</div>
+</div>
+<div class="md:w-1/3">
+<div class="bg-primary rounded-[28px] p-xl text-on-primary h-full relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="font-heading-lg text-heading-lg mb-4">내 집의 가치,<br>궁금하신가요?</h3>
+<p class="font-body-md text-primary-fixed mb-8 opacity-90">빅데이터 분석과 현장 실사를 통해 가장 정확한 시세를 진단해드립니다.</p>
+<button class="bg-surface-container-lowest text-primary font-subtitle text-body-md px-6 py-3 rounded-xl hover:bg-primary-fixed transition-colors">
+                                시세 진단 받기
+                            </button>
+</div>
+<span class="material-symbols-outlined absolute -bottom-6 -right-6 text-[140px] opacity-10 rotate-12">monitoring</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-surface-container-highest border-t border-outline-variant py-xl">
+<div class="max-w-[1200px] mx-auto px-page-margin">
+<div class="flex flex-col md:flex-row justify-between gap-10">
+<div>
+<h1 class="font-display-lg text-heading-lg text-primary mb-4">미담공장 공인중개사</h1>
+<p class="text-on-surface-variant text-body-sm mb-1">대표: 박인별 | 사업자등록번호: 123-45-67890</p>
+<p class="text-on-surface-variant text-body-sm mb-1">주소: 경기도 성남시 분당구 판교역로 123</p>
+<p class="text-on-surface-variant text-body-sm">대표번호: 031-123-4567 | 팩스: 031-123-4568</p>
+</div>
+<div class="flex gap-12">
+<div>
+<h4 class="font-subtitle text-body-sm mb-4">서비스</h4>
+<ul class="space-y-2">
+<li class=""><a class="text-on-surface-variant text-body-sm hover:text-primary" href="#">매물 검색</a></li>
+<li class=""><a class="text-on-surface-variant text-body-sm hover:text-primary" href="#">시세 확인</a></li>
+<li class=""><a class="text-on-surface-variant text-body-sm hover:text-primary" href="#">상담 예약</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-subtitle text-body-sm mb-4">고객지원</h4>
+<ul class="space-y-2">
+<li class=""><a class="text-on-surface-variant text-body-sm hover:text-primary" href="#">공지사항</a></li>
+<li class=""><a class="text-on-surface-variant text-body-sm hover:text-primary" href="#">자주 묻는 질문</a></li>
+<li class=""><a class="text-on-surface-variant text-body-sm hover:text-primary" href="#">문의하기</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-on-surface-variant text-[11px] flex gap-2">
+<span>© 2024 MIDAM FACTORY REAL ESTATE. All rights reserved.</span>
+<span>|</span>
+<a id="agent-login-btn" class="hover:text-primary text-[11px]" href="admin.html">Agent Login</a>
+</p>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-primary" href="#"><span class="material-symbols-outlined text-lg">chat</span></a>
+<a class="text-on-surface-variant hover:text-primary" href="#"><span class="material-symbols-outlined text-lg">share</span></a>
+</div>
+</div>
+</div>
+</footer>
+<script src="db.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  try {
+    const posts = await db.getPosts();
+    const previewContainer = document.getElementById('board-preview');
+    const newsSection = document.getElementById('news-section');
+    if (!posts || posts.length === 0) {
+      if (newsSection) newsSection.style.display = 'none';
+      return;
+    }
+    const latest = posts.slice(0, 3);
+    let html = '';
+    latest.forEach(post => {
+      const plainText = db.markdownToText(post.content).slice(0, 60);
+      html += `
+        <div onclick="location.href='news-detail.html?id=${post.id}'" class="group flex items-center justify-between py-4 border-b border-outline-variant/30 cursor-pointer hover:bg-white/50 px-2 rounded-lg transition-colors">
+          <div class="flex items-center gap-4">
+            <span class="px-2 py-0.5 bg-surface-dim text-on-surface-variant rounded text-[11px] font-bold">${post.category}</span>
+            <div>
+              <p class="font-body-lg text-on-surface group-hover:text-primary transition-colors font-bold">${post.title}</p>
+              <p class="text-body-sm text-on-surface-variant mt-1 line-clamp-1">${plainText}...</p>
+            </div>
+          </div>
+          <span class="font-body-sm text-on-surface-variant whitespace-nowrap">${post.date}</span>
+        </div>
+      `;
+    });
+    previewContainer.innerHTML = html;
+  } catch (e) {
+    console.error(e);
+  }
+});
+</script>
+</body></html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>성남 공인중개사 - 관리자 대시보드</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#1c1c11",
+                    "tertiary-fixed-dim": "#9ccfd8",
+                    "on-error": "#ffffff",
+                    "background": "#fcfae6",
+                    "secondary": "#5d6314",
+                    "on-background": "#1c1c11",
+                    "outline-variant": "#c8c8ad",
+                    "on-primary-fixed": "#1b1d00",
+                    "surface-container-low": "#f6f4e1",
+                    "primary-container": "#eaf732",
+                    "secondary-container": "#e2e98c",
+                    "inverse-on-surface": "#f3f2de",
+                    "on-surface-variant": "#474833",
+                    "on-secondary-fixed-variant": "#454a00",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed": "#1b1d00",
+                    "primary-fixed-dim": "#c4d000",
+                    "on-error-container": "#93000a",
+                    "surface": "#fcfae6",
+                    "outline": "#787961",
+                    "on-tertiary-fixed-variant": "#174e55",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#e0ed25",
+                    "tertiary-container": "#c2f6ff",
+                    "surface-dim": "#dcdbc8",
+                    "on-primary-fixed-variant": "#464a00",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#fcfae6",
+                    "on-secondary-container": "#63691a",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#5d6300",
+                    "inverse-primary": "#c4d000",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e5e3d0",
+                    "on-primary-container": "#697000",
+                    "secondary-fixed-dim": "#c6cd73",
+                    "tertiary-fixed": "#b8ebf4",
+                    "secondary-fixed": "#e2e98c",
+                    "tertiary": "#33666d",
+                    "surface-variant": "#e5e3d0",
+                    "primary": "#5d6300",
+                    "inverse-surface": "#313124",
+                    "error": "#ba1a1a",
+                    "on-tertiary-container": "#40727a",
+                    "surface-container-high": "#eae9d6",
+                    "surface-container": "#f0efdb",
+                    "on-tertiary-fixed": "#001f24"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xxl": "48px",
+                    "base": "16px",
+                    "page-margin": "20px",
+                    "sm": "8px",
+                    "lg": "24px",
+                    "gutter": "12px",
+                    "xl": "32px",
+                    "max-width": "480px",
+                    "md": "12px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "body-sm": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Hanken Grotesk"],
+                    "display-lg": ["Hanken Grotesk"],
+                    "display-hero": ["Hanken Grotesk"],
+                    "subtitle": ["Hanken Grotesk"],
+                    "label-tabular": ["JetBrains Mono"],
+                    "heading-md": ["Hanken Grotesk"],
+                    "heading-lg": ["Hanken Grotesk"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background-color: #fcfae6;
+            font-family: 'Hanken Grotesk', sans-serif;
+            color: #1c1c11;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center">
+<header class="bg-surface-container-lowest border-b border-outline-variant top-0 sticky z-50 w-full">
+<div class="flex justify-between items-center px-page-margin h-14 max-w-[1200px] mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:bg-surface-gray p-2 rounded-full">menu</button>
+<a href="index.html"><h1 class="font-display-lg-mobile text-display-lg-mobile text-primary">성남 공인중개사</h1></a>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant font-subtitle hover:text-primary" href="#">매물찾기</a>
+<a class="text-on-surface-variant font-subtitle hover:text-primary" href="news.html">부동산 뉴스 &amp; 소식</a>
+<a class="text-on-surface-variant font-subtitle hover:text-primary" href="#">전문가 상담</a>
+</div>
+<div class="flex items-center gap-2">
+<button class="material-symbols-outlined text-primary hover:bg-surface-gray p-2 rounded-full">search</button>
+</div>
+</div>
+</header>
+<main class="w-full max-w-[1000px] px-page-margin pt-xl pb-xxl flex-grow flex items-center justify-center">
+<section id="login-section" class="w-full max-w-md bg-white p-lg rounded-2xl shadow-lg border border-outline-variant/30 hidden">
+<h2 class="font-heading-lg text-heading-lg text-on-surface text-center mb-lg">관리자 로그인</h2>
+<form id="login-form" class="space-y-base">
+<div>
+<label class="block font-subtitle text-body-md text-on-surface mb-sm" for="password-input">비밀번호</label>
+<input id="password-input" class="w-full h-12 px-4 rounded-lg border border-outline bg-white focus:border-primary focus:ring-1 focus:ring-primary font-body-md" placeholder="관리자 비밀번호를 입력하세요" type="password" required/>
+</div>
+<button type="submit" class="w-full h-12 bg-primary text-on-primary rounded-lg font-subtitle hover:opacity-90 transition-opacity">로그인</button>
+</form>
+<p id="login-error" class="text-error text-body-sm font-semibold text-center mt-base hidden">비밀번호가 올바르지 않습니다.</p>
+</section>
+<section id="dashboard-section" class="w-full bg-white p-lg rounded-2xl shadow-md border border-outline-variant/30 hidden">
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-md border-b border-outline-variant/30 pb-base mb-lg">
+<div>
+<h2 class="font-heading-lg text-heading-lg text-on-surface">게시글 관리 대시보드</h2>
+<p class="font-body-md text-on-surface-variant">등록된 소식을 관리하고 작성할 수 있습니다.</p>
+</div>
+<div class="flex gap-sm w-full sm:w-auto">
+<button onclick="location.href='news-write.html'" class="flex-1 sm:flex-none h-11 px-4 bg-primary text-on-primary rounded-lg font-subtitle hover:opacity-90 transition-opacity">새 글 작성</button>
+<button id="logout-btn" class="flex-1 sm:flex-none h-11 px-4 bg-surface-container-highest text-on-surface rounded-lg font-subtitle hover:bg-outline-variant/20 transition-colors">로그아웃</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline-variant text-on-surface-variant font-subtitle text-body-sm bg-surface-container-low">
+<th class="p-4 w-16">번호</th>
+<th class="p-4 w-28">카테고리</th>
+<th class="p-4">제목</th>
+<th class="p-4 w-32">작성일</th>
+<th class="p-4 w-36 text-center">관리</th>
+</tr>
+</thead>
+<tbody id="posts-tbody" class="font-body-md text-on-surface">
+</tbody>
+</table>
+</div>
+<div id="no-posts-msg" class="text-center py-xxl text-on-surface-variant font-body-lg hidden">
+                    작성된 게시글이 없습니다.
+                </div>
+</section>
+</main>
+<footer class="w-full bg-surface-container-highest py-xl mt-xxl mb-16 md:mb-0">
+<div class="max-w-[1200px] mx-auto px-page-margin">
+<div class="flex flex-col md:flex-row justify-between gap-10">
+<div>
+<h1 class="font-display-lg text-heading-lg text-primary mb-4">미담공장 공인중개사</h1>
+<p class="text-on-surface-variant text-body-sm mb-1">대표: 박인별 | 사업자등록번호: 123-45-67890</p>
+<p class="text-on-surface-variant text-body-sm mb-1">주소: 경기도 성남시 분당구 판교역로 123</p>
+<p class="text-on-surface-variant text-body-sm">대표번호: 031-123-4567 | 팩스: 031-123-4568</p>
+</div>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-on-surface-variant text-[11px]">© 2024 Seongnam Real Estate. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center pt-2 pb-safe-bottom bg-surface-container-lowest shadow-[0px_-2px_8px_rgba(0,0,0,0.08)] rounded-t-xl h-16">
+<button onclick="location.href='index.html'" class="flex flex-col items-center justify-center text-text-tertiary transition-transform active:scale-95">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-tabular text-[10px]">홈</span>
+</button>
+<button onclick="location.href='news.html'" class="flex flex-col items-center justify-center text-text-tertiary transition-transform active:scale-95">
+<span class="material-symbols-outlined">newspaper</span>
+<span class="font-label-tabular text-[10px]">소식</span>
+</button>
+<button class="flex flex-col items-center justify-center text-text-tertiary transition-transform active:scale-95">
+<span class="material-symbols-outlined">domain</span>
+<span class="font-label-tabular text-[10px]">매물</span>
+</button>
+<button onclick="location.href='admin.html'" class="flex flex-col items-center justify-center text-primary transition-transform active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-tabular text-[10px]">마이</span>
+</button>
+</nav>
+<script src="db.js"></script>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            checkAuth();
+
+            document.getElementById('login-form').addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const pwd = document.getElementById('password-input').value;
+                const config = await db.loadConfig();
+                const errorMsg = document.getElementById('login-error');
+
+                if (pwd === config.admin_password) {
+                    sessionStorage.setItem('isAdmin', 'true');
+                    errorMsg.classList.add('hidden');
+                    window.location.reload();
+                } else {
+                    errorMsg.classList.remove('hidden');
+                }
+            });
+
+            document.getElementById('logout-btn').addEventListener('click', () => {
+                sessionStorage.removeItem('isAdmin');
+                window.location.reload();
+            });
+        });
+
+        async function checkAuth() {
+            const loginSec = document.getElementById('login-section');
+            const dashSec = document.getElementById('dashboard-section');
+
+            if (db.isAdmin()) {
+                loginSec.classList.add('hidden');
+                dashSec.classList.remove('hidden');
+                await renderDashboard();
+            } else {
+                loginSec.classList.remove('hidden');
+                dashSec.classList.add('hidden');
+            }
+        }
+
+        async function renderDashboard() {
+            const posts = await db.getPosts();
+            const tbody = document.getElementById('posts-tbody');
+            const noPosts = document.getElementById('no-posts-msg');
+
+            tbody.innerHTML = '';
+            if (!posts || posts.length === 0) {
+                noPosts.classList.remove('hidden');
+                return;
+            }
+            noPosts.classList.add('hidden');
+
+            posts.forEach((post, index) => {
+                const tr = document.createElement('tr');
+                tr.className = "border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors";
+                tr.innerHTML = `
+                    <td class="p-4 font-label-tabular">${posts.length - index}</td>
+                    <td class="p-4"><span class="px-2 py-0.5 bg-primary-container text-on-primary-container rounded text-[11px] font-bold">${post.category}</span></td>
+                    <td class="p-4 font-bold text-primary hover:underline cursor-pointer" onclick="location.href='news-detail.html?id=${post.id}'">${post.title}</td>
+                    <td class="p-4 font-label-tabular text-on-surface-variant">${post.date}</td>
+                    <td class="p-4 flex justify-center gap-sm">
+                        <button onclick="location.href='news-write.html?id=${post.id}'" class="h-9 px-3 bg-secondary text-on-secondary text-body-sm font-subtitle rounded hover:opacity-90 transition-opacity">수정</button>
+                        <button onclick="deletePostItem('${post.id}')" class="h-9 px-3 bg-error text-on-error text-body-sm font-subtitle rounded hover:opacity-90 transition-opacity">삭제</button>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        async function deletePostItem(id) {
+            if (confirm("정말로 삭제하시겠습니까?")) {
+                try {
+                    await db.deletePost(id);
+                    alert("게시글이 삭제되었습니다.");
+                    await renderDashboard();
+                } catch (e) {
+                    alert("삭제 실패: " + e.message);
+                }
+            }
+        }
+    </script>
+</body></html>

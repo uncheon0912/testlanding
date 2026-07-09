@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>성남 공인중개사 - 소식 상세보기</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#1c1c11",
+                    "tertiary-fixed-dim": "#9ccfd8",
+                    "on-error": "#ffffff",
+                    "background": "#fcfae6",
+                    "secondary": "#5d6314",
+                    "on-background": "#1c1c11",
+                    "outline-variant": "#c8c8ad",
+                    "on-primary-fixed": "#1b1d00",
+                    "surface-container-low": "#f6f4e1",
+                    "primary-container": "#eaf732",
+                    "secondary-container": "#e2e98c",
+                    "inverse-on-surface": "#f3f2de",
+                    "on-surface-variant": "#474833",
+                    "on-secondary-fixed-variant": "#454a00",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed": "#1b1d00",
+                    "primary-fixed-dim": "#c4d000",
+                    "on-error-container": "#93000a",
+                    "surface": "#fcfae6",
+                    "outline": "#787961",
+                    "on-tertiary-fixed-variant": "#174e55",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#e0ed25",
+                    "tertiary-container": "#c2f6ff",
+                    "surface-dim": "#dcdbc8",
+                    "on-primary-fixed-variant": "#464a00",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#fcfae6",
+                    "on-secondary-container": "#63691a",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#5d6300",
+                    "inverse-primary": "#c4d000",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e5e3d0",
+                    "on-primary-container": "#697000",
+                    "secondary-fixed-dim": "#c6cd73",
+                    "tertiary-fixed": "#b8ebf4",
+                    "secondary-fixed": "#e2e98c",
+                    "tertiary": "#33666d",
+                    "surface-variant": "#e5e3d0",
+                    "primary": "#5d6300",
+                    "inverse-surface": "#313124",
+                    "error": "#ba1a1a",
+                    "on-tertiary-container": "#40727a",
+                    "surface-container-high": "#eae9d6",
+                    "surface-container": "#f0efdb",
+                    "on-tertiary-fixed": "#001f24"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xxl": "48px",
+                    "base": "16px",
+                    "page-margin": "20px",
+                    "sm": "8px",
+                    "lg": "24px",
+                    "gutter": "12px",
+                    "xl": "32px",
+                    "max-width": "480px",
+                    "md": "12px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "body-sm": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Hanken Grotesk"],
+                    "display-lg": ["Hanken Grotesk"],
+                    "display-hero": ["Hanken Grotesk"],
+                    "subtitle": ["Hanken Grotesk"],
+                    "label-tabular": ["JetBrains Mono"],
+                    "heading-md": ["Hanken Grotesk"],
+                    "heading-lg": ["Hanken Grotesk"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body {
+            background-color: #fcfae6;
+            font-family: 'Hanken Grotesk', sans-serif;
+            color: #1c1c11;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center pb-16 md:pb-0">
+<header class="bg-surface-container-lowest border-b border-outline-variant top-0 sticky z-50 w-full">
+<div class="flex justify-between items-center px-page-margin h-14 max-w-[1200px] mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:bg-surface-gray p-2 rounded-full">menu</button>
+<a href="index.html"><h1 class="font-display-lg-mobile text-display-lg-mobile text-primary">성남 공인중개사</h1></a>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant font-subtitle hover:text-primary" href="#">매물찾기</a>
+<a class="text-primary font-bold" href="news.html">부동산 뉴스 &amp; 소식</a>
+<a class="text-on-surface-variant font-subtitle hover:text-primary" href="#">전문가 상담</a>
+</div>
+<div class="flex items-center gap-2">
+<button class="material-symbols-outlined text-primary hover:bg-surface-gray p-2 rounded-full">search</button>
+</div>
+</div>
+</header>
+<main class="w-full max-w-[800px] px-page-margin pt-xl pb-xxl flex-1">
+<section class="mb-lg">
+<a href="news.html" class="inline-flex items-center gap-1 text-primary hover:underline font-subtitle text-body-md mb-base h-11">
+<span class="material-symbols-outlined">arrow_back</span> 목록으로 돌아가기
+</a>
+<div id="admin-actions" class="hidden flex gap-sm mb-base">
+<button id="edit-btn" class="h-11 px-4 bg-secondary text-on-secondary rounded-lg font-subtitle hover:opacity-90 transition-opacity">수정</button>
+<button id="delete-btn" class="h-11 px-4 bg-error text-on-error rounded-lg font-subtitle hover:opacity-90 transition-opacity">삭제</button>
+</div>
+<div id="post-header" class="border-b border-outline-variant/30 pb-lg">
+<div id="post-category" class="inline-block px-2.5 py-1 bg-primary-container text-on-primary-container rounded-full font-label-tabular text-xs mb-sm">로딩 중...</div>
+<h2 id="post-title" class="font-heading-lg text-heading-lg text-on-surface leading-snug">로딩 중...</h2>
+<p id="post-date" class="font-label-tabular text-outline mt-xs">YYYY.MM.DD</p>
+</div>
+</section>
+<section id="post-body" class="bg-white p-lg rounded-2xl shadow-sm border border-outline-variant/30 font-body-lg text-on-surface leading-relaxed min-h-[300px]">
+</section>
+</main>
+<footer class="w-full bg-surface-container-highest mt-xxl py-xl mb-16 md:mb-0">
+<div class="max-w-[1200px] mx-auto px-page-margin">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg pb-xl border-b border-outline-variant">
+<div>
+<h5 class="font-heading-md text-primary mb-base">성남 공인중개사</h5>
+<p class="font-body-md text-on-surface-variant mb-xs">경기도 성남시 수정구 수정로 123</p>
+<p class="font-body-md text-on-surface-variant">사업자등록번호: 123-45-67890</p>
+</div>
+<div>
+<h6 class="font-subtitle text-on-surface mb-base">서비스</h6>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">매물 검색</a></li>
+<li><a class="hover:text-primary transition-colors" href="news.html">뉴스 &amp; 소식</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">시세 리포트</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-subtitle text-on-surface mb-base">고객 지원</h6>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">자주 묻는 질문</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">1:1 문의</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">이용 약관</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-base">
+<h6 class="font-subtitle text-on-surface mb-base">상담 문의</h6>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">call</span>
+<span class="font-heading-md text-primary">1588-0000</span>
+</div>
+</div>
+</div>
+<div class="pt-base flex flex-col md:flex-row justify-between items-center gap-base">
+<p class="font-body-sm text-on-surface-variant flex gap-2">
+<span>© 2024 Seongnam Real Estate. All Rights Reserved.</span>
+<span>|</span>
+<a id="agent-login-btn" class="hover:text-primary" href="admin.html">Agent Login</a>
+</p>
+<div class="flex gap-lg">
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary" href="#">share</a>
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary" href="#">language</a>
+</div>
+</div>
+</div>
+</footer>
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center pt-2 pb-safe-bottom bg-surface-container-lowest shadow-[0px_-2px_8px_rgba(0,0,0,0.08)] rounded-t-xl h-16">
+<button onclick="location.href='index.html'" class="flex flex-col items-center justify-center text-text-tertiary transition-transform active:scale-95">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-tabular text-[10px]">홈</span>
+</button>
+<button onclick="location.href='news.html'" class="flex flex-col items-center justify-center text-primary transition-transform active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">newspaper</span>
+<span class="font-label-tabular text-[10px]">소식</span>
+</button>
+<button class="flex flex-col items-center justify-center text-text-tertiary transition-transform active:scale-95">
+<span class="material-symbols-outlined">domain</span>
+<span class="font-label-tabular text-[10px]">매물</span>
+</button>
+<button onclick="location.href='admin.html'" class="flex flex-col items-center justify-center text-text-tertiary transition-transform active:scale-95">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-tabular text-[10px]">마이</span>
+</button>
+</nav>
+<script src="db.js"></script>
+<script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const id = new URLSearchParams(window.location.search).get('id');
+            if (!id) {
+                showError("잘못된 접근입니다.");
+                return;
+            }
+
+            const post = await db.getPost(id);
+            if (!post) {
+                showError("존재하지 않는 게시글입니다.");
+                return;
+            }
+
+            document.getElementById('post-category').textContent = post.category;
+            document.getElementById('post-title').textContent = post.title;
+            document.getElementById('post-date').textContent = post.date;
+            document.getElementById('post-body').innerHTML = db.renderMarkdown(post.content);
+
+            if (db.isAdmin()) {
+                const actions = document.getElementById('admin-actions');
+                actions.classList.remove('hidden');
+
+                document.getElementById('edit-btn').addEventListener('click', () => {
+                    window.location.href = `news-write.html?id=${post.id}`;
+                });
+
+                document.getElementById('delete-btn').addEventListener('click', async () => {
+                    if (confirm("정말로 이 게시글을 삭제하시겠습니까?")) {
+                        try {
+                            await db.deletePost(post.id);
+                            alert("게시글이 삭제되었습니다.");
+                            window.location.href = 'news.html';
+                        } catch (e) {
+                            alert("삭제 실패: " + e.message);
+                        }
+                    }
+                });
+            }
+        });
+
+        function showError(msg) {
+            const body = document.getElementById('post-body');
+            body.innerHTML = `<div class="text-center py-xxl"><p class="text-error font-heading-md">${msg}</p><p class="text-on-surface-variant mt-sm font-body-md">잠시 후 소식 목록으로 이동합니다...</p></div>`;
+            setTimeout(() => {
+                window.location.href = 'news.html';
+            }, 3000);
+        }
+    </script>
+</body></html>

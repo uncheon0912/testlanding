@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>성남 공인중개사 - 부동산 뉴스 &amp; 소식</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#1c1c11",
+                    "tertiary-fixed-dim": "#9ccfd8",
+                    "on-error": "#ffffff",
+                    "background": "#fcfae6",
+                    "secondary": "#5d6314",
+                    "on-background": "#1c1c11",
+                    "outline-variant": "#c8c8ad",
+                    "on-primary-fixed": "#1b1d00",
+                    "surface-container-low": "#f6f4e1",
+                    "primary-container": "#eaf732",
+                    "secondary-container": "#e2e98c",
+                    "inverse-on-surface": "#f3f2de",
+                    "on-surface-variant": "#474833",
+                    "on-secondary-fixed-variant": "#454a00",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-fixed": "#1b1d00",
+                    "primary-fixed-dim": "#c4d000",
+                    "on-error-container": "#93000a",
+                    "surface": "#fcfae6",
+                    "outline": "#787961",
+                    "on-tertiary-fixed-variant": "#174e55",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#e0ed25",
+                    "tertiary-container": "#c2f6ff",
+                    "surface-dim": "#dcdbc8",
+                    "on-primary-fixed-variant": "#464a00",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#fcfae6",
+                    "on-secondary-container": "#63691a",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#5d6300",
+                    "inverse-primary": "#c4d000",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e5e3d0",
+                    "on-primary-container": "#697000",
+                    "secondary-fixed-dim": "#c6cd73",
+                    "tertiary-fixed": "#b8ebf4",
+                    "secondary-fixed": "#e2e98c",
+                    "tertiary": "#33666d",
+                    "surface-variant": "#e5e3d0",
+                    "primary": "#5d6300",
+                    "inverse-surface": "#313124",
+                    "error": "#ba1a1a",
+                    "on-tertiary-container": "#40727a",
+                    "surface-container-high": "#eae9d6",
+                    "surface-container": "#f0efdb",
+                    "on-tertiary-fixed": "#001f24"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xxl": "48px",
+                    "base": "16px",
+                    "page-margin": "20px",
+                    "sm": "8px",
+                    "lg": "24px",
+                    "gutter": "12px",
+                    "xl": "32px",
+                    "max-width": "480px",
+                    "md": "12px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "body-sm": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Hanken Grotesk"],
+                    "display-lg": ["Hanken Grotesk"],
+                    "display-hero": ["Hanken Grotesk"],
+                    "subtitle": ["Hanken Grotesk"],
+                    "label-tabular": ["JetBrains Mono"],
+                    "heading-md": ["Hanken Grotesk"],
+                    "heading-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "body-sm": ["13px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["22px", {"lineHeight": "30px", "fontWeight": "700"}],
+                    "display-lg": ["26px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-hero": ["30px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "subtitle": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "label-tabular": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+                    "heading-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "heading-lg": ["22px", {"lineHeight": "30px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fcfae6;
+            font-family: 'Hanken Grotesk', sans-serif;
+            color: #1c1c11;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #c8c8ad;
+            border-radius: 10px;
+        }
+        .active-tab {
+            border-bottom: 2px solid #5d6300;
+            color: #5d6300;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center pb-16 md:pb-0">
+<header class="bg-surface-container-lowest dark:bg-inverse-surface border-b border-border-light dark:border-outline-variant docked full-width top-0 sticky z-50 w-full">
+<div class="flex justify-between items-center px-page-margin h-14 max-w-[1200px] mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary hover:bg-surface-gray transition-colors p-2 rounded-full">menu</button>
+<a href="index.html"><h1 class="font-display-lg-mobile text-display-lg-mobile text-primary dark:text-primary-fixed">성남 공인중개사</h1></a>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant dark:text-surface-variant font-subtitle hover:text-primary" href="#">매물찾기</a>
+<a class="text-primary dark:text-primary-fixed font-bold" href="news.html">부동산 뉴스 &amp; 소식</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-subtitle hover:text-primary" href="#">전문가 상담</a>
+</div>
+<div class="flex items-center gap-2">
+<button class="material-symbols-outlined text-primary hover:bg-surface-gray transition-colors p-2 rounded-full">search</button>
+</div>
+</div>
+</header>
+<main class="w-full max-w-[1200px] px-page-margin pt-xl pb-xxl grid grid-cols-1 lg:grid-cols-12 gap-lg">
+<div class="lg:col-span-8">
+<section class="mb-lg">
+<h2 class="font-heading-lg text-heading-lg text-on-surface mb-xs">부동산 뉴스 &amp; 소식</h2>
+<p class="font-body-md text-on-surface-variant">성남시 부동산 시장의 최신 소식과 전문가의 인사이트를 만나보세요.</p>
+</section>
+<section class="mb-xl">
+<div class="relative">
+<input id="search-input" class="w-full h-14 px-12 rounded-xl border border-outline bg-white focus:border-primary focus:ring-2 focus:ring-primary-container font-body-md transition-all shadow-sm" placeholder="관심 있는 키워드를 검색해보세요 (예: 재개발, 판교 신도시)" type="text"/>
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+</div>
+</section>
+<nav class="flex gap-lg border-b border-outline-variant mb-lg overflow-x-auto whitespace-nowrap custom-scrollbar">
+<button onclick="switchCategory('전체', this)" class="px-xs py-base font-subtitle active-tab transition-all">전체</button>
+<button onclick="switchCategory('뉴스', this)" class="px-xs py-base font-subtitle text-on-surface-variant hover:text-primary transition-all">뉴스</button>
+<button onclick="switchCategory('공지사항', this)" class="px-xs py-base font-subtitle text-on-surface-variant hover:text-primary transition-all">공지사항</button>
+<button onclick="switchCategory('부동산 팁', this)" class="px-xs py-base font-subtitle text-on-surface-variant hover:text-primary transition-all">부동산 팁</button>
+</nav>
+<div id="news-list" class="space-y-md">
+</div>
+</div>
+<aside class="lg:col-span-4 space-y-lg">
+<section class="bg-white p-lg rounded-xl shadow-[0px_2px_8px_rgba(0,0,0,0.08)] flex flex-col items-center text-center">
+  <div class="w-24 h-24 rounded-full overflow-hidden border-2 border-primary-container shadow-md mb-4 bg-surface-dim">
+    <div class="w-full h-full bg-cover bg-center" style="background-image: url('profiletest.png');"></div>
+  </div>
+  <h5 class="font-subtitle text-subtitle text-on-surface mb-1">박인별 대표 공인중개사</h5>
+  <p class="font-body-sm text-on-surface-variant mb-4">성남 지역 10년 경력의 든든한 동반자</p>
+  <a href="tel:031-123-4567" class="w-full py-3 bg-primary text-on-primary font-subtitle rounded-lg text-body-sm hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+    <span class="material-symbols-outlined text-sm">call</span> 전화 문의하기
+  </a>
+</section>
+<section class="bg-white p-lg rounded-xl shadow-[0px_2px_8px_rgba(0,0,0,0.08)]">
+<h4 class="font-subtitle text-on-surface mb-base flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+                    가장 많이 본 소식
+                </h4>
+<ul class="space-y-base">
+<li class="group cursor-pointer">
+<div class="flex gap-base">
+<span class="font-label-tabular text-primary text-[18px] font-bold">01</span>
+<p class="font-body-md text-on-surface group-hover:text-primary transition-colors line-clamp-2">판교 테크노밸리 인근 주거 단지 경쟁률 심화</p>
+</div>
+</li>
+<li class="group cursor-pointer border-t border-outline-variant pt-base">
+<div class="flex gap-base">
+<span class="font-label-tabular text-primary text-[18px] font-bold">02</span>
+<p class="font-body-md text-on-surface group-hover:text-primary transition-colors line-clamp-2">성남시, 소규모 주택 정비 사업 지원 확대 발표</p>
+</div>
+</li>
+<li class="group cursor-pointer border-t border-outline-variant pt-base">
+<div class="flex gap-base">
+<span class="font-label-tabular text-primary text-[18px] font-bold">03</span>
+<p class="font-body-md text-on-surface group-hover:text-primary transition-colors line-clamp-2">전세 사기 예방을 위한 필독 체크리스트 5가지</p>
+</div>
+</li>
+</ul>
+</section>
+<section class="bg-primary-container p-lg rounded-xl shadow-sm">
+<h4 class="font-heading-md text-on-primary-container mb-sm">위클리 리포트 구독</h4>
+<p class="font-body-md text-on-primary-container opacity-80 mb-base">매주 목요일, 성남 부동산 핵심 요약을 메일로 보내드립니다.</p>
+<div class="flex flex-col gap-sm">
+<input class="w-full h-12 px-base rounded-lg border-none focus:ring-2 focus:ring-primary font-body-md" placeholder="이메일 주소를 입력하세요" type="email"/>
+<button class="h-12 w-full bg-on-surface text-white rounded-lg font-subtitle active:scale-98 transition-transform">무료로 구독하기</button>
+</div>
+</section>
+<section class="bg-tertiary-container p-lg rounded-xl shadow-sm relative overflow-hidden group">
+<div class="absolute -right-8 -bottom-8 w-32 h-32 bg-white opacity-20 rounded-full group-hover:scale-110 transition-transform duration-500"></div>
+<h4 class="font-heading-md text-on-tertiary-container mb-sm">전문가 1:1 상담</h4>
+<p class="font-body-md text-on-tertiary-container opacity-80 mb-base">복잡한 부동산 문제, 성남 최고의 전문가들이 해결해 드립니다.</p>
+<button class="flex items-center justify-center gap-xs w-full py-4 bg-white text-secondary font-subtitle rounded-xl shadow-sm hover:shadow-md active:scale-95 transition-all">
+                    상담 신청하기
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</section>
+</aside>
+</main>
+<footer class="w-full bg-surface-container-highest dark:bg-inverse-surface mt-xxl py-xl mb-16 md:mb-0">
+<div class="max-w-[1200px] mx-auto px-page-margin">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg pb-xl border-b border-outline-variant">
+<div>
+<h5 class="font-heading-md text-primary mb-base">성남 공인중개사</h5>
+<p class="font-body-md text-on-surface-variant mb-xs">경기도 성남시 수정구 수정로 123</p>
+<p class="font-body-md text-on-surface-variant">사업자등록번호: 123-45-67890</p>
+</div>
+<div>
+<h6 class="font-subtitle text-on-surface mb-base">서비스</h6>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">매물 검색</a></li>
+<li><a class="hover:text-primary transition-colors" href="news.html">뉴스 &amp; 소식</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">시세 리포트</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-subtitle text-on-surface mb-base">고객 지원</h6>
+<ul class="space-y-sm font-body-md text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">자주 묻는 질문</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">1:1 문의</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">이용 약관</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-base">
+<h6 class="font-subtitle text-on-surface mb-base">상담 문의</h6>
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">call</span>
+<span class="font-heading-md text-primary">1588-0000</span>
+</div>
+</div>
+</div>
+<div class="pt-base flex flex-col md:flex-row justify-between items-center gap-base">
+<p class="font-body-sm text-on-surface-variant flex gap-2">
+<span>© 2024 Seongnam Real Estate. All Rights Reserved.</span>
+<span>|</span>
+<a id="agent-login-btn" class="hover:text-primary" href="admin.html">Agent Login</a>
+</p>
+<div class="flex gap-lg">
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary" href="#">share</a>
+<a class="material-symbols-outlined text-on-surface-variant hover:text-primary" href="#">language</a>
+</div>
+</div>
+</div>
+</footer>
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center pt-2 pb-safe-bottom bg-surface-container-lowest dark:bg-inverse-surface shadow-[0px_-2px_8px_rgba(0,0,0,0.08)] rounded-t-xl h-16">
+<button onclick="location.href='index.html'" class="flex flex-col items-center justify-center text-text-tertiary dark:text-outline transition-transform active:scale-95">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-tabular text-[10px]">홈</span>
+</button>
+<button onclick="location.href='news.html'" class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed-dim transition-transform active:scale-95">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">newspaper</span>
+<span class="font-label-tabular text-[10px]">소식</span>
+</button>
+<button class="flex flex-col items-center justify-center text-text-tertiary dark:text-outline transition-transform active:scale-95">
+<span class="material-symbols-outlined">domain</span>
+<span class="font-label-tabular text-[10px]">매물</span>
+</button>
+<button onclick="location.href='admin.html'" class="flex flex-col items-center justify-center text-text-tertiary dark:text-outline transition-transform active:scale-95">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-tabular text-[10px]">마이</span>
+</button>
+</nav>
+<script src="db.js"></script>
+<script>
+        let allPosts = [];
+        let currentCategory = '전체';
+
+        document.addEventListener('DOMContentLoaded', async () => {
+            allPosts = await db.getPosts();
+            renderList();
+
+            const searchInput = document.getElementById('search-input');
+            searchInput.addEventListener('input', renderList);
+
+            searchInput.addEventListener('focus', () => {
+                searchInput.parentElement.classList.add('scale-[1.01]');
+            });
+            searchInput.addEventListener('blur', () => {
+                searchInput.parentElement.classList.remove('scale-[1.01]');
+            });
+        });
+
+        function switchCategory(category, element) {
+            currentCategory = category;
+            const tabs = document.querySelectorAll('nav button');
+            tabs.forEach(t => t.classList.remove('active-tab', 'text-on-surface-variant'));
+            tabs.forEach(t => t.classList.add('text-on-surface-variant'));
+            element.classList.add('active-tab');
+            element.classList.remove('text-on-surface-variant');
+            renderList();
+        }
+
+        function renderList() {
+            const listContainer = document.getElementById('news-list');
+            const searchInput = document.getElementById('search-input');
+            const query = (searchInput ? searchInput.value : '').toLowerCase().trim();
+
+            let filtered = allPosts;
+            if (currentCategory !== '전체') {
+                filtered = filtered.filter(p => p.category === currentCategory);
+            }
+            if (query) {
+                filtered = filtered.filter(p => p.title.toLowerCase().includes(query) || p.content.toLowerCase().includes(query));
+            }
+
+            if (filtered.length === 0) {
+                listContainer.innerHTML = '<div class="text-center py-xxl text-on-surface-variant font-body-lg">일치하는 소식이 없습니다.</div>';
+                return;
+            }
+
+            let html = '';
+            filtered.forEach(post => {
+                const snippet = db.markdownToText(post.content).slice(0, 100);
+                const imgUrl = 'profiletest.png';
+                html += `
+                    <article onclick="location.href='news-detail.html?id=${post.id}'" class="flex flex-col md:flex-row gap-base p-base bg-white rounded-xl shadow-[0px_2px_8px_rgba(0,0,0,0.08)] hover:scale-[0.99] transition-transform cursor-pointer">
+                        <div class="w-full md:w-48 h-32 rounded-lg overflow-hidden shrink-0">
+                            <img class="w-full h-full object-cover" src="${imgUrl}" alt="${post.title}"/>
+                        </div>
+                        <div class="flex flex-col justify-between py-xs flex-1">
+                            <div>
+                                <span class="inline-block px-2 py-0.5 bg-primary-container text-on-primary-container rounded-full font-label-tabular text-[11px] mb-xs">${post.category}</span>
+                                <h3 class="font-heading-md text-heading-md mb-xs line-clamp-1">${post.title}</h3>
+                                <p class="font-body-md text-on-surface-variant line-clamp-2">${snippet}...</p>
+                            </div>
+                            <div class="mt-sm flex items-center justify-between">
+                                <span class="font-label-tabular text-label-tabular text-outline">${post.date}</span>
+                                <span class="material-symbols-outlined text-outline text-[18px]">bookmark</span>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            });
+            listContainer.innerHTML = html;
+        }
+    </script>
+</body></html>
