@@ -144,7 +144,7 @@ async function uploadImage(file) {
     });
 
     if (res.ok) {
-      return imagePath;
+      return `https://raw.githubusercontent.com/${owner}/${repo}/main/${imagePath}`;
     } else {
       const err = await res.json();
       console.error("Image upload failed, fallback to base64 Data URL", err);
